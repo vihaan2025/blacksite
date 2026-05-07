@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: black;
+  overflow: hidden;
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(4px);
+}
+
+.login-card {
+  position: relative;
+  width: 400px;
+  padding: 40px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,255,255,0.3);
+  backdrop-filter: blur(20px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 0 40px rgba(0,255,255,0.3);
+}
+
+.icon {
+  font-size: 60px;
+  color: cyan;
+  align-self: center;
+}
+
+.login-card h1 {
+  color: cyan;
+  text-align: center;
+  letter-spacing: 5px;
+}
+
+.login-card p {
+  color: white;
+  text-align: center;
+}
+
+.login-card input {
+  padding: 15px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+.login-card button {
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: cyan;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  transform: scale(1.05);
+}
+
+.signup-btn {
+  background: crimson !important;
+  color: white !important;
+}
+
+.dashboard {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #020024, #000000);
+  color: white;
+  padding: 40px;
+}
+
+.dashboard h1 {
+  color: cyan;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,255,255,0.2);
+  box-shadow: 0 0 20px rgba(0,255,255,0.2);
+}
+
+.card h2 {
+  color: cyan;
+  margin-bottom: 15px;
+}
